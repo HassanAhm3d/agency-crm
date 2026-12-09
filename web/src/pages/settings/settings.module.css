@@ -1,0 +1,6 @@
+.page { max-width: 860px; }
+@media (max-width: 760px) {
+  /* full-size tap targets; dialogs are inside .page too */
+  .page :global(.btn) { min-height: 44px; min-width: 44px; }
+  .page :global(.field) input, .page :global(.field) select, .page input:global(.input) { min-height: 44px; }
+}

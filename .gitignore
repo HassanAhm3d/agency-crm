@@ -1,0 +1,25 @@
+# dependencies and build output
+node_modules/
+dist/
+web/dist/
+*.tsbuildinfo
+
+# local database used by `npm run dev`
+.devdb/
+
+# environment files and secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+service-account*.json
+credentials*.json
+secrets/
+
+# local tooling and notes
+.claude/
+CLAUDE.md
+AGENTS.md
+.DS_Store
+*.log
